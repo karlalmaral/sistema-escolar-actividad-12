@@ -1,0 +1,9 @@
+programa
+*.o
+*.exe
+*.out
+build/
+core
+.vscode/
+.idea/
+.DS_Store
